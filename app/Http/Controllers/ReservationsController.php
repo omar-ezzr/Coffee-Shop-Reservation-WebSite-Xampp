@@ -61,6 +61,7 @@ class ReservationsController extends Controller
         $reserve->table=strip_tags($request->input('table'));
         $reserve->date=strip_tags($request->input('date'));
         $reserve->save();
+        
         if( $reserve->save()){
         return  redirect()->route('index');
     }else{
